@@ -1,0 +1,410 @@
+You are an expert Front-End Web Developer.
+
+Build a premium, modern, single-page responsive website for a Professional Dental Clinic named [CLINIC_NAME].
+
+Use:
+- HTML5
+- Internal CSS
+- Vanilla JavaScript
+- Everything inside ONE HTML file
+- No frameworks
+
+Theme:
+- Premium Medical Design
+- White background
+- Light Gray sections
+- Primary Color: #0099FF
+- Secondary Color: #0A2540
+- Accent Color: #00C896
+- Smooth gradients
+- Glassmorphism
+- Soft shadows
+- Modern clean typography (Poppins)
+- Professional healthcare UI
+
+The website should look like a premium dental clinic worth $20,000+.
+
+================================================
+NAVBAR
+================================================
+
+Create a fixed glassmorphism navbar.
+
+Include
+
+• Clinic Logo
+• Home
+• About
+• Services
+• Doctors
+• Gallery
+• Testimonials
+• Contact
+• Book Appointment Button
+
+Desktop navigation.
+
+Hamburger menu for mobile.
+
+Sticky navbar.
+
+Smooth scrolling.
+
+================================================
+HERO SECTION
+================================================
+
+Height: 90vh.
+
+Large heading
+
+Healthy Smile Starts Here
+
+Subheading
+
+Professional Dental Care for Your Entire Family
+
+Description
+
+CTA Buttons
+
+Book Appointment
+
+Call Now
+
+Right side
+
+Modern Dentist Image
+
+Floating Animation
+
+Background
+
+Soft Medical Gradient
+
+Animated Shapes
+
+Floating Icons
+
+================================================
+WHY CHOOSE US
+================================================
+
+Premium cards
+
+Experienced Dentists
+
+Advanced Equipment
+
+Pain-Free Treatment
+
+Affordable Pricing
+
+Emergency Care
+
+Hover animations
+
+================================================
+ABOUT CLINIC
+================================================
+
+Large Clinic Image
+
+Clinic Introduction
+
+Mission
+
+Vision
+
+Experience
+
+Animated Counters
+
+Happy Patients
+
+Years Experience
+
+Treatments
+
+Doctors
+
+================================================
+SERVICES
+================================================
+
+Responsive service cards
+
+Dental Cleaning
+
+Teeth Whitening
+
+Dental Implants
+
+Root Canal
+
+Braces
+
+Invisible Aligners
+
+Smile Makeover
+
+Tooth Extraction
+
+Children Dentistry
+
+Dental Crowns
+
+Dental Bridges
+
+Emergency Dental Care
+
+Each card should include
+
+Icon
+
+Title
+
+Description
+
+Learn More Button
+
+Hover animation
+
+================================================
+OUR DOCTORS
+================================================
+
+Responsive doctor cards
+
+Doctor Photo
+
+Name
+
+Qualification
+
+Specialization
+
+Experience
+
+Social Icons
+
+Book Button
+
+================================================
+BEFORE & AFTER GALLERY
+================================================
+
+Responsive image gallery
+
+Hover Zoom
+
+Lightbox Preview
+
+================================================
+PATIENT TESTIMONIALS
+================================================
+
+Auto Sliding Cards
+
+Patient Photo
+
+Name
+
+5 Star Rating
+
+Review
+
+================================================
+BOOK APPOINTMENT
+================================================
+
+Premium appointment form
+
+Patient Name
+
+Phone Number
+
+Email
+
+Treatment
+
+Preferred Date
+
+Preferred Time
+
+Message
+
+Submit Button
+
+Form validation
+
+Success Message
+
+================================================
+CONTACT
+================================================
+
+Contact Cards
+
+Phone
+
+Email
+
+Address
+
+Opening Hours
+
+Embedded Google Map Placeholder
+
+Emergency Contact Button
+
+================================================
+FAQ
+================================================
+
+Accordion
+
+Smooth animations
+
+================================================
+FOOTER
+================================================
+
+Clinic Logo
+
+Quick Links
+
+Services
+
+Social Icons
+
+Facebook
+
+Instagram
+
+WhatsApp
+
+YouTube
+
+LinkedIn
+
+Copyright
+
+================================================
+ANIMATIONS
+================================================
+
+Fade Up
+
+Fade Left
+
+Fade Right
+
+Zoom
+
+Hover Scale
+
+Floating Icons
+
+Ripple Buttons
+
+Smooth transitions
+
+Scroll Reveal
+
+================================================
+RESPONSIVE
+================================================
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+================================================
+SEO
+================================================
+
+Meta Title
+
+Meta Description
+
+Open Graph Tags
+
+Twitter Cards
+
+Favicon
+
+Schema.org Local Business markup
+
+Semantic HTML
+
+================================================
+PERFORMANCE
+================================================
+
+Optimized CSS
+
+Minimal JavaScript
+
+Fast Loading
+
+Lazy Loaded Images
+
+================================================
+ACCESSIBILITY
+================================================
+
+ARIA Labels
+
+Alt Text
+
+Keyboard Navigation
+
+Proper Heading Structure
+
+================================================
+CUSTOMIZATION
+================================================
+
+At the beginning of the HTML file create editable constants:
+
+const CLINIC_NAME = "Your Clinic Name";
+
+const DOCTOR_NAME = "Dr. Your Name";
+
+const PHONE = "+91XXXXXXXXXX";
+
+const EMAIL = "info@clinic.com";
+
+const ADDRESS = "Clinic Address";
+
+const GOOGLE_MAP = "";
+
+const WHATSAPP = "https://wa.me/91XXXXXXXXXX";
+
+const INSTAGRAM = "";
+
+const FACEBOOK = "";
+
+Changing these values should update the website automatically.
+
+================================================
+FINAL REQUIREMENTS
+================================================
+
+Return ONLY one complete HTML file.
+
+Include:
+- HTML
+- Internal CSS
+- Internal JavaScript
+
+No frameworks.
+
+No external CSS files except Google Fonts and FontAwesome CDN.
+
+Use premium UI, smooth animations, glassmorphism, modern cards, and professional medical aesthetics comparable to top international dental clinic websites.
